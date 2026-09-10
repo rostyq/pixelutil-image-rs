@@ -9,7 +9,7 @@ repository = "https://github.com/rostyq/pixelutil-image-rs"
 
 [dependencies]
 image = { version = "0.25", default-features = false }
-nalgebra = { version = "0.34", optional = true, default-features = false }
+nalgebra = { version = "0.35", optional = true, default-features = false }
 
 [features]
 nalgebra = ["dep:nalgebra"]
