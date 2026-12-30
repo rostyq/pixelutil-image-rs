@@ -102,7 +102,7 @@ macro_rules! impl_pixel_index {
     };
 }
 
-#[cfg(any(target_pointer_width = "32", target_pointer_width = "64"))]
+#[cfg(target_pointer_width = "64")]
 impl_pixel_index!(unsigned inbound u8, u16);
 #[cfg(any(target_pointer_width = "16", target_pointer_width = "32"))]
 impl_pixel_index!(unsigned inbound u8, u16, usize);
